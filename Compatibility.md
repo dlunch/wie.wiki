@@ -1,7 +1,7 @@
 # General
 
 - Audio is not implemented yet
-- Saving is not implemented on web
+- Database is not implemented on web
 
 # Compatibility Table
 
