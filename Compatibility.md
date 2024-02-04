@@ -5,7 +5,7 @@
 
 # Compatibility Table
 
-|Vendor|Id|ApiName|Status|Note|
+|Vendor|Id|Api|Name|Status|Note|
 |-|-|-|-|-|-|
 |KTF|0102CA89|WIPI/C|미니게임천국1|Playable||
 |KTF|010219EC|WIPI/C|미니게임천국2|Playable||
