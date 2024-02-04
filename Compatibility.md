@@ -2,7 +2,7 @@
 
 - Audio is not implemented yet
 - Database is not implemented on web
-- LGT vendor is not supported
+- LGT apps are not supported
 
 # Compatibility Table
 
