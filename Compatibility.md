@@ -1,6 +1,6 @@
 # General
 
-- Audio is not implemented yet
+- Not all audio are playable
 - Database is not implemented on web
 - LGT apps are not supported
 
