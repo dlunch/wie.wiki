@@ -16,5 +16,6 @@
 |KTF|010100D5|WIPI/Java|영웅서기1|Menu||
 |KTF|01035D0B|WIPI/Java|영웅서기2|Menu||
 |KTF|01022079|WIPI/Java|짜요짜요타이쿤|Playable||
+|KTF|010100D5|WIPI/Java|프린세스메이커4|Ingame||
 |SKT|0051574505|WIPI/Java|에이지오브엠파이어2|Playable||
 |LGT|0002BA0E|WIPI/C|검은방2|Ingame||
