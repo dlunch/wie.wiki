@@ -19,3 +19,6 @@
 |KTF|010100D5|WIPI/Java|프린세스메이커4|Ingame||
 |SKT|0051574505|WIPI/Java|에이지오브엠파이어2|Playable||
 |LGT|0002BA0E|WIPI/C|검은방2|Ingame||
+|LGT|0002E829|WIPI/C|검은방3|Intro||
+|LGT|00029747|WIPI/C|테일즈위버 막시민편|Intro||
+
