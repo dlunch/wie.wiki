@@ -14,7 +14,7 @@
 |KTF|PD003753|WIPI/C|슈퍼액션히어로|Playable||
 |KTF|PD004088|WIPI/Java|프린세스메이커4|Playable||
 |KTF|PD004335|WIPI/C|미니게임천국2|Playable||
-|KTF|PD004517|WIPI/Java|영웅서기2|Menu||
+|KTF|PD004517|WIPI/Java|영웅서기2|Playable||
 |KTF|PD005489|WIPI/C|액션퍼즐패밀리|Playable||
 |KTF|PD006539|WIPI/C|리듬스타1|Playable||
 |KTF|PD007058|WIPI/Java|팝픈뮤직|Playable||
