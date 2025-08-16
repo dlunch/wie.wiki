@@ -1,7 +1,6 @@
 # General
 
 - MIDI audio is not available
-- Database is not implemented on web
 
 # Compatibility Table
 
